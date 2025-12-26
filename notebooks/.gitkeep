@@ -1,0 +1,3 @@
+# Placeholder to keep notebooks/ directory in git
+# Files:
+# - train_lora.ipynb (main training notebook for Colab)

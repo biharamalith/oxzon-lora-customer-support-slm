@@ -1,0 +1,4 @@
+# Placeholder to keep artifacts/ directory in git
+# Subdirectories:
+# - lora_adapter/ (LoRA weights after training)
+# - merged_model/ (optional: base + adapter merged)

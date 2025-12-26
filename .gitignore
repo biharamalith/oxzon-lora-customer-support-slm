@@ -1,0 +1,127 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ===========================
+# Virtual Environments
+# ===========================
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# ===========================
+# Jupyter Notebook
+# ===========================
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# ===========================
+# Model Artifacts (Large Files)
+# ===========================
+# Uncomment these if you don't want to track model weights in git
+# artifacts/lora_adapter/
+# artifacts/merged_model/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.h5
+
+# Keep adapter_config.json and other configs
+!artifacts/lora_adapter/adapter_config.json
+!artifacts/lora_adapter/README.md
+
+# ===========================
+# Training Outputs
+# ===========================
+# Keep loss curve and sample outputs for submission
+# outputs/loss_curve.png - KEEP
+# outputs/sample_outputs.md - KEEP
+# outputs/training_log.json - KEEP
+
+# Temporary training files
+runs/
+logs/
+wandb/
+mlruns/
+lightning_logs/
+*.log
+
+# ===========================
+# Google Colab
+# ===========================
+sample_data/
+.config/
+*.tar.gz
+*.zip
+
+# ===========================
+# Data (Optional)
+# ===========================
+# Keep the dataset for submission
+# data/customer_support.jsonl - KEEP
+
+# Temporary data files
+*.tmp
+*.bak
+*.cache
+
+# ===========================
+# OS Generated
+# ===========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ===========================
+# Secrets (Never commit!)
+# ===========================
+*.pem
+*.key
+secrets.json
+credentials.json
+.env.local
+.env.*.local
